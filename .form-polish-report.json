@@ -1,0 +1,10 @@
+{
+  "entities": {
+    "ABCABC Erfassung": {
+      "placeholders_set": 5,
+      "defaults_keys": ["datum", "status"],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten (Titel, Beschreibung, Datum, Status, Anmerkungen) — keine Number-Felder, keine Applookup-Ketten, nichts berechenbar. Status mit klarem Anfangswert (Offen), Datum mit 'heute'-Default."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "AbcabcErfassungDialog.tsx": {
+    "titel": "z. B. ABCABC-2026-05",
+    "beschreibung": "Beschreibung des Eintrags, Besonderheiten, Kontext...",
+    "datum": "Wann wurde es erfasst?",
+    "status": "Wähle einen Status",
+    "anmerkungen": "Zusätzliche Informationen, Notizen..."
+  }
+}
